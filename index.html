@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DigiMynd</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7"
+      crossorigin="anonymous" />
+    <!-- fevicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      href="/assets/images/favicon/favicon-96x96.png"
+      sizes="96x96" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/assets/images/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/assets/images/favicon /apple-touch-icon.png" />
+    <link rel="manifest" href="/assets/images/favicon/site.webmanifest" />
+    <!-- AOS  -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- css Link -->
+    <link rel="stylesheet" href="/style/style.css" />
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="nav-container">
+          <div class="nav-logo">
+            <img src="/assets/images/logo.png" class="img-fluid" alt="" />
+          </div>
+          <div class="nav-item">
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#service">Services</a></li>
+              <li><a href="#faq">FAQs</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="nav-btn">
+            <button><a href="#contact">Contact Us</a></button>
+          </div>
+        </div>
+      </nav>
+      <!-- Responsive navbar -->
+      <div class="nav-respo">
+        <div class="nav-logo">
+          <img src="/assets/images/logo.png" class="img-fluid" alt="" />
+        </div>
+        <div class="nav-item-respo">
+          <a
+            class="btn"
+            data-bs-toggle="offcanvas"
+            href="#offcanvasExample"
+            role="button"
+            aria-controls="offcanvasExample">
+            <img src="/assets/images/menu.png" alt="" />
+          </a>
+
+          <div
+            class="offcanvas offcanvas-start bg-dark"
+            tabindex="-1"
+            id="offcanvasExample"
+            aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+                <img src="/assets/images/logo.png" class="img-fluid" alt="" />
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+              <div class="nav-res-item">
+                <ul>
+                  <li data-bs-toggle="offcanvas"><a href="#home">Home</a></li>
+                  <li data-bs-toggle="offcanvas">
+                    <a href="#service">Services</a>
+                  </li>
+                  <li data-bs-toggle="offcanvas"><a href="#faq">FAQs</a></li>
+                  <li data-bs-toggle="offcanvas">
+                    <a href="#contact">Contact</a>
+                  </li>
+                  <li data-bs-toggle="offcanvas">
+                    <button><a href="#contact">Contact Us</a></button>
+                  </li>
+                </ul>
+              </div>
+              <div class="nav-res-btn"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+     
+      <!-- Responsive navbar -->
+      <div class="hero-container" id="home" >
+        <div class="text-container" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1000" >
+          <h1>
+            The Only <span class="high-text">Digital Marketing Agency</span> you
+            <br />
+            need for your <span class="high-text">Brand!</span>
+          </h1>
+          <p>
+            DigiMynd blends strategy, creativity, and performance to turn <br />
+            digital presence into real-world results.
+          </p>
+          <button><a href="">Contact Us</a></button>
+          <div class="client-fed-container container">
+            <div class="row g-4">
+              <div
+                class="col-md-4 col-lg-4 col-xl-4 col-sm-12col-xl-4 col-lg-4 col-sm-12 text-center">
+                <div class="client-content">
+                  <p class="counter" data-target="110" data-suffix="+">0</p>
+                  <p>Happy Clients</p>
+                </div>
+              </div>
+              <div
+                class="col-md-4 col-lg-4 col-xl-4 col-sm-12col-xl-4 col-lg-4 col-sm-12 text-center">
+                <div class="client-content">
+                  <p class="counter" data-target="5" data-suffix="+">0</p>
+                  <p>Years of Experience</p>
+                </div>
+              </div>
+              <div
+                class="col-md-4 col-lg-4 col-xl-4 col-sm-12col-xl-4 col-lg-4 col-sm-12 text-center">
+                <div class="client-content">
+                  <p class="counter" data-target="98" data-suffix="%">0</p>
+                  <p>Client Satisfaction</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="marquee-box">
+            <marquee behavior="scroll" direction="left" scrollamount="10">
+              <span class="marquee-item">Social Media Marketing</span>
+              <span class="marquee-item">Food/Product Photography</span>
+              <span class="marquee-item">Content Writing</span>
+              <span class="marquee-item">Digital Ads</span>
+              <span class="marquee-item">Graphic Design</span>
+              <span class="marquee-item">Web Development</span>
+              <span class="marquee-item">SEO</span>
+              <span class="marquee-item">UI/UX</span>
+              <span class="marquee-item">Influencer Marketing</span>
+            </marquee>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- Services section -->
+      <section class="services-section" id="service">
+        <div class="container mt-5">
+          <div class="service-title text-center" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1000">
+            <p class="service-sub-title">Solution for every need</p>
+            <h2 class="service-main-title">Services We <br />Offer</h2>
+          </div>
+          <div class="row g-5 text-center"  data-aos="zoom-in-down" data-aos-delay="50" data-aos-duration="1000">
+            <div class="col-md-4 col-lg-4 col-xl-4 col-sm-12 text-center">
+              <div class="services-content">
+                <div class="service-img p-2">
+                  <img
+                    src="/assets/images/services-img/digital-marketing 1.png"
+                    alt=""
+                    width="370"
+                    class="img-fluid" />
+                </div>
+                <div class="service-text">
+                  <p class="service-pro-title">Digital Marketing</p>
+                  <span class="service-pro-para"
+                    >Purposeful, persuasive content that communicates your
+                    message — tailored for web, ads, blogs, and brand voice
+                    consistency everywhere.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4 col-xl-4 col-sm-12 text-center">
+              <div class="services-content">
+                <div class="service-img p-2">
+                  <img
+                    src="/assets/images/services-img/social media.png"
+                    alt=""
+                    width="370"
+                    class="img-fluid" />
+                </div>
+                <div class="service-text">
+                  <p class="service-pro-title">Social Media Marketing</p>
+                  <span class="service-pro-para"
+                    >We craft scroll-stopping content and campaigns that grow
+                    engagement, build communities, and position your brand as
+                    culturally relevant.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4 col-xl-4 col-sm-12text-center">
+              <div class="services-content">
+                <div class="service-img p-2">
+                  <img
+                    src="/assets/images/services-img/Zomato-Swiggy.png"
+                    alt=""
+                    width="370"
+                    class="img-fluid" />
+                </div>
+                <div class="service-text">
+                  <p class="service-pro-title">Swiggy/Zomato Growth</p>
+                  <span class="service-pro-para"
+                    >Boost visibility and sales on delivery platforms — from
+                    banner creatives to platform-specific ads and growth hacks
+                    that drive orders.</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row g-5 mt-2 text-center" data-aos="zoom-in-down" data-aos-delay="50" data-aos-duration="1000">
+            <div class="col-md-4 col-lg-4 col-xl-4 col-sm-12text-center">
+              <div class="services-content">
+                <div class="service-img p-2">
+                  <img
+                    src="/assets/images/services-img/web dev.png"
+                    alt=""
+                    width="370"
+                    class="img-fluid" />
+                </div>
+                <div class="service-text">
+                  <p class="service-pro-title">Web Development</p>
+                  <span class="service-pro-para"
+                    >Pixel-perfect, high-performance websites built for speed,
+                    UX, and conversion — crafted to elevate your digital
+                    presence from day one.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4 col-xl-4 col-sm-12text-center">
+              <div class="services-content">
+                <div class="service-img p-2">
+                  <img
+                    src="/assets/images/services-img/photography.png"
+                    alt=""
+                    width="370"
+                    class="img-fluid" />
+                </div>
+                <div class="service-text">
+                  <p class="service-pro-title">Product/Food Photography</p>
+                  <span class="service-pro-para"
+                    >Deliciously styled visuals and product shots that highlight
+                    your brand’s appeal — shot with precision, passion, and
+                    platform-optimized aesthetics.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4 col-xl-4 col-sm-12text-center">
+              <div class="services-content">
+                <div class="service-img p-2">
+                  <img
+                    src="/assets/images/services-img/paid ads 1.png"
+                    alt=""
+                    width="370"
+                    class="img-fluid" />
+                </div>
+                <div class="service-text">
+                  <p class="service-pro-title">Digital Paid Ads</p>
+                  <span class="service-pro-para"
+                    >High-performance ad campaigns across Google, Meta, and
+                    beyond — optimized for ROI, reach, and real-time results
+                    that scale brands.</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row g-5 mt-2 text-center" data-aos="zoom-in-down" data-aos-delay="50" data-aos-duration="1000">
+            <div class="col-md-4 col-lg-4 col-xl-4 col-sm-12text-center">
+              <div class="services-content">
+                <div class="service-img p-2">
+                  <img
+                    src="/assets/images/services-img/gd 1.png"
+                    alt=""
+                    width="370"
+                    class="img-fluid" />
+                </div>
+                <div class="service-text">
+                  <p class="service-pro-title">Graphic Design</p>
+                  <span class="service-pro-para"
+                    >Visual storytelling crafted with intent — from logos to
+                    ads, we design brand-first creatives that captivate and
+                    convert effortlessly.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4 col-xl-4 col-sm-12text-center">
+              <div class="services-content">
+                <div class="service-img p-2">
+                  <img
+                    src="/assets/images/services-img/influencer 1.png"
+                    alt=""
+                    width="370"
+                    class="img-fluid" />
+                </div>
+                <div class="service-text">
+                  <p class="service-pro-title">Influencer Marketing</p>
+                  <span class="service-pro-para"
+                    >Connect your brand with the right voices — curated creator
+                    campaigns that engage authentically and drive action across
+                    social platforms.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4 col-xl-4 col-sm-12text-center">
+              <div class="services-content">
+                <div class="service-img p-2">
+                  <img
+                    src="/assets/images/services-img/seo.png"
+                    alt=""
+                    width="370"
+                    class="img-fluid" />
+                </div>
+                <div class="service-text">
+                  <p class="service-pro-title">SEO</p>
+                  <span class="service-pro-para"
+                    >Get discovered organically — our SEO strategies boost
+                    visibility, rankings, and long-term traffic with smart
+                    keyword and content planning.</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Services section -->
+      <!-- Choose Us Section -->
+      <section class="choose-us-section">
+        <div class="choose-title text-center mt-5">
+          <h2 class="choose-head p-5">Why Choose Us?</h2>
+        </div>
+
+        <div class="container">
+          <div class="row g-5" >
+            <div class="col-md-3 col-lg-3 col-xl-3 col-sm-12" data-aos="flip-left" data-aos-delay="50" data-aos-duration="1000">
+              <div class="choose-service-content choose-1 text-center">
+                <div class="choose-logo">
+                  <img src="/assets/images/chhose-icon/1.png" width="" alt="" />
+                </div>
+                <div class="choose-para">
+                  <p>End-to-End Services</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 col-lg-3 col-xl-3 col-sm-12" data-aos="flip-left" data-aos-delay="50" data-aos-duration="1000">
+              <div class="choose-service-content choose-2 text-center">
+                <div class="choose-logo">
+                  <img
+                    src="/assets/images/chhose-icon/2.png"
+                    class="img-fluid pb-4"
+                    width=""
+                    alt="" />
+                </div>
+                <div class="choose-para">
+                  <p>Client-Centric Approach</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 col-lg-3 col-xl-3 col-sm-12" data-aos="flip-left" data-aos-delay="50" data-aos-duration="1000">
+              <div class="choose-service-content choose-3 text-center">
+                <div class="choose-logo">
+                  <img src="/assets/images/chhose-icon/3.png" width="" alt="" />
+                </div>
+                <div class="choose-para">
+                  <p>Results-Driven Strategy</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 col-lg-3 col-xl-3 col-sm-12" data-aos="flip-left" data-aos-delay="50" data-aos-duration="1000">
+              <div class="choose-service-content choose-4 text-center">
+                <div class="choose-logo">
+                  <img src="/assets/images/chhose-icon/4.png" width="" alt="" />
+                </div>
+                <div class="choose-para">
+                  <p>Design Meets Performance</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row mt-5 g-5">
+            <div class="col-md-3 col-lg-3 col-xl-3 col-sm-12" data-aos="flip-right" data-aos-delay="50" data-aos-duration="1000">
+              <div class="choose-service-content choose-5  text-center">
+                <div class="choose-logo">
+                  <img src="/assets/images/chhose-icon/5.png" width="" alt="" />
+                </div>
+                <div class="choose-para mt-2">
+                  <p>Data Security</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 col-lg-3 col-xl-3 col-sm-12" data-aos="flip-right" data-aos-delay="50" data-aos-duration="1000">
+              <div class="choose-service-content choose-6 text-center">
+                <div class="choose-logo">
+                  <img src="/assets/images/chhose-icon/6.png" width="" alt="" />
+                </div>
+                <div class="choose-para mt-2">
+                  <p>Unlimited Revisions</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 col-lg-3 col-xl-3 col-sm-12"  data-aos="flip-right" data-aos-delay="50" data-aos-duration="1000" >
+              <div class="choose-service-content choose-7 text-center">
+                <div class="choose-logo">
+                  <img src="/assets/images/chhose-icon/7.png" width="" alt="" />
+                </div>
+                <div class="choose-para mt-2">
+                  <p>Experienced Team</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 col-lg-3 col-xl-3 col-sm-12"  data-aos="flip-right" data-aos-delay="50" data-aos-duration="1000">
+              <div class="choose-service-content choose-8 text-center">
+                <div class="choose-logo">
+                  <img src="/assets/images/chhose-icon/8.png" width="" alt="" />
+                </div>
+                <div class="choose-para mt-2">
+                  <p>Quality Lead Generation</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Choose Us Section -->
+      <!-- Testomonial -->
+      <section class="testomonial mt-5">
+        <div class="conatiner pt-5">
+          <div class="testomonial-head text-center">
+            <p class="testo-sub">Testimonials</p>
+            <h2 class="testo-main">Don’t just take our words</h2>
+          </div>
+        </div>
+        <div class="testimonial-container"  data-aos="zoom-out" data-aos-delay="50" data-aos-duration="1000">
+          <div class="testimonial-grid">
+            <div class="image-container" id="image-container"></div>
+            <div class="testimonial-content">
+              <div>
+                <div id="rating-stars"></div>
+                <h3 class="name" id="name"></h3>
+                <p class="designation" id="designation"></p>
+                <p class="quote" id="quote"></p>
+              </div>
+
+              <div class="arrow-buttons">
+                <button class="arrow-button prev-button" id="prev-button">
+                  <img src="/assets/images/arrow-square-left.png" alt="" />
+                </button>
+                <button class="arrow-button next-button" id="next-button">
+                  <img src="/assets/images/arrow-square-right.png" alt="" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Testomonial -->
+      <section class="faq-section" id="faq">
+        <div class="conatiner-fluid mt-5">
+          <div class="row g-3"  >
+            <div class="col-md-4 col-lg-4 col-xl-4 col-sm-12" data-aos="fade-down-right" data-aos-delay="50" data-aos-duration="1000">
+              <div class="faq-img">
+                <img src="/assets/images/faq 1.png" class="img-fluid" alt="" />
+              </div>
+            </div>
+            <div class="col-md-7 col-lg-7 col-xl-7 col-sm-12">
+              <div class="faq-content text-center">
+                <p class="faq-sub">Have questions?</p>
+                <h2 class="faq-main">We are happy to answer!</h2>
+              </div>
+              <div class="container overflow-hidden" id="faq">
+                <div class="accodianContainer mt-5"  data-aos="fade-down-left" data-aos-delay="50" data-aos-duration="1000">
+                  <div
+                    class="accordion accordion-flush"
+                    id="accordionFlushExample">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#flush-collapseOne"
+                          aria-expanded="false"
+                          aria-controls="flush-collapseOne">
+                          <span class="text-light"
+                            >How can DigiMynd help me grow my business?</span
+                          >
+                        </button>
+                      </h2>
+                      <div
+                        id="flush-collapseOne"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fw-bold text-light">
+                          DigiMynd drives business growth by generating
+                          high-quality leads, boosting sales, and increasing
+                          brand awareness through creative, data-driven
+                          strategies across all online platforms, ensuring
+                          measurable results and long-term success.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#flush-collapseTwo"
+                          aria-expanded="false"
+                          aria-controls="flush-collapseTwo">
+                          <img
+                            src="/assets/accordianIcon.png"
+                            alt=""
+                            class="img-fluid" />
+                          <span class="text-light"
+                            >What services does DigiMynd offer?</span
+                          >
+                        </button>
+                      </h2>
+                      <div
+                        id="flush-collapseTwo"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fw-bold text-light">
+                          We provide social media marketing, creative videos and
+                          graphic design, website development, lead generation,
+                          digital ads, and specialized growth strategies for
+                          Swiggy/Zomato, ensuring comprehensive business growth.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#flush-collapseThree"
+                          aria-expanded="false"
+                          aria-controls="flush-collapseThree">
+                          <img
+                            src="/assets/accordianIcon.png"
+                            alt=""
+                            class="img-fluid" />
+                          <span class="text-light"
+                            >What industries does DigiMynd specialize in?</span
+                          >
+                        </button>
+                      </h2>
+                      <div
+                        id="flush-collapseThree"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fw-bold text-light">
+                          DigiMynd specializes in lead generation for all types
+                          of industries, including Real Estate, Finance, and any
+                          other business query. Additionally, we specialize in
+                          Swiggy/Zomato growth management for restaurants, bars,
+                          and cafes.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#flush-collapseFour"
+                          aria-expanded="false"
+                          aria-controls="flush-collapseFour">
+                          <img
+                            src="/assets/accordianIcon.png"
+                            alt=""
+                            class="img-fluid" />
+                          <span class="text-light"
+                            >How DigiMynd is different from other digital
+                            marketing agencies?</span
+                          >
+                        </button>
+                      </h2>
+                      <div
+                        id="flush-collapseFour"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fw-bold text-light">
+                          DigiMynd stands out from other marketing agencies by
+                          specializing in high-quality lead generation for all
+                          industries, like Real Estate and Finance, and offering
+                          tailored Swiggy/Zomato growth management for
+                          restaurants, bars, and cafes. Our 360° marketing
+                          solutions, combining creative videos, graphic design,
+                          social media, digital ads, and website development,
+                          deliver measurable results with a focus on boosting
+                          sales and brand awareness across all online platforms.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#flush-collapseFive"
+                          aria-expanded="false"
+                          aria-controls="flush-collapseFive">
+                          <img
+                            src="/assets/accordianIcon.png"
+                            alt=""
+                            class="img-fluid" />
+                          <span class="text-light"
+                            >What are benefits of partnering with digital
+                            marketing company?</span
+                          >
+                        </button>
+                      </h2>
+                      <div
+                        id="flush-collapseFive"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fw-bold text-light">
+                          Partnering with DigiMynd offers your business access
+                          to specialized lead generation for all industries,
+                          including Real Estate and Finance, and expert
+                          Swiggy/Zomato growth management for restaurants, bars,
+                          and cafes. Our 360° marketing solutions—featuring
+                          social media marketing, creative videos, graphic
+                          design, website development, and targeted digital
+                          ads—ensure high-quality leads, increased sales, and
+                          enhanced brand awareness across all online platforms.
+                          With a data-driven, creative approach, DigiMynd
+                          delivers measurable results, making us a strategic
+                          partner for sustainable business growth.239
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="contact-us mt-5" id="contact">
+        <div class="container contact-container">
+          <div class="row">
+            <div class="col-md-6 col-lg-6 col-xl-6 col-sm-12"  data-aos="fade-right" data-aos-delay="50" data-aos-duration="1000">
+              <div class="contact-content">
+                <div class="contact-head">
+                  <span class="contact-title">Contact Us</span>
+                  <p class="contact-title-par">
+                    We help you to grow your business easier and
+                    <span class="contact-title-para">faster!</span>
+                  </p>
+                </div>
+                <div class="contact-touch">
+                  <p class="contact-touch-text">Get in touch:</p>
+                  <a href="tel:9156986700" class="text-decoration-none">
+                    <span class="contact"
+                      ><img
+                        src="/assets/images/call-calling.png"
+                        class="m-2" />+91 9156986700</span
+                    ></a
+                  >
+                  <a
+                    href="mailto:digimynds@gmail.com"
+                    class="text-decoration-none">
+                    <span class="contact"
+                      ><img
+                        src="/assets/images/sms-edit.png"
+                        class="m-2"
+                        alt="" />digimynds@gmail.com</span
+                    >
+                  </a>
+                  <p class="contact-touch-text">Hours</p>
+                  <p class="contact">Mon-Sat 10AM - 6PM</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-6 col-xl-6 col-sm-12 contact-form"  data-aos="fade-left" data-aos-delay="50" data-aos-duration="1000">
+              <div class="contact-form-conatiner">
+                <div class="conatact-form-title">
+                  <p class="contact-form-text">
+                    Have an idea or don’t know where to start? Just send us a
+                    message and our team will connect!
+                  </p>
+                </div>
+                <form action="https://formspree.io/f/mgvklkod" method="POST">
+                  <input
+                    class="in-form"
+                    type="text"
+                    name="name"
+                    required
+                    placeholder="Full Name" />
+                  <input
+                    class="in-form"
+                    type="email"
+                    name="email"
+                    id=""
+                    placeholder="Email" />
+                  <input
+                    class="in-form"
+                    type="text"
+                    name="Phone Number"
+                    required
+                    placeholder="Phone number" />
+                  <input
+                    class="in-form"
+                    id="in-mess"
+                    type="text"
+                    name="message"
+                    placeholder="Message" />
+                  <div class="sub-btn">
+                    <button type="submit">
+                      <div class="svg-wrapper-1">
+                        <div class="svg-wrapper">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 24 24"
+                            width="24"
+                            height="24">
+                            <path fill="none" d="M0 0h24v24H0z"></path>
+                            <path
+                              fill="currentColor"
+                              d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z"></path>
+                          </svg>
+                        </div>
+                      </div>
+                      <span>Send Message</span>
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="mt-5">
+      <div class="container"  data-aos="zoom-in-up" data-aos-delay="50" data-aos-duration="1000">
+        <div class="row">
+          <div class="col-md-6 col-lg-6 col-xl-6 col-sm-12">
+            <div class="footer-item">
+              <div class="log">
+                <img src="/assets/images/logo.png" class="img-fluid" alt="" />
+              </div>
+              <p>
+                <a href="" class="text-decoration-none footer-text"
+                  >703-Global City, Virar West <br />
+                  401303</a
+                >
+              </p>
+              <p>
+                <a
+                  href="mailto:digimynds@gmail.com"
+                  class="text-decoration-none footer-text">
+                  Support: digimynds@gmail.com </a
+                >
+              </p>
+              <div class="soc-icon">
+                <ul>
+                  <li>
+                    <a
+                      href="https://www.facebook.com/share/1KhxWs9Dng/?mibextid=LQQJ4d"
+                      class="text-decoration-none"
+                      ><img src="/assets/images/facebook.png" alt=""
+                    /></a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.instagram.com/digi.mynd?igsh=MTA5ZmM1d3c0Z2Nueg%3D%3D&utm_source=qr"
+                      class="text-decoration-none"
+                      ><img src="/assets/images/insta.png" alt=""
+                    /></a>
+                  </li>
+                  <li>
+                    <a href="" class="text-decoration-none"
+                      ><img src="/assets/images/twitter.png" alt=""
+                    /></a>
+                  </li>
+                  <li>
+                    <a href="" class="text-decoration-none"
+                      ><img src="/assets/images/yt.png" alt=""
+                    /></a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-6 col-xl-6 col-sm-12">
+            <div class="footer-list-item">
+              <p class="footer-title">MENU</p>
+              <ul>
+                <li>
+                  <a href="#home">Home</a>
+                </li>
+                <li>
+                  <a href="#service">Services</a>
+                </li>
+                <li>
+                  <a href="#faq">FAQs</a>
+                </li>
+                <li>
+                  <a href="#contact">Contact</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <hr class="mt-5" />
+          <div class="footer-year">
+            <div class="year-title">
+              <p>© <span id="year"></span> DigiMynd</p>
+            </div>
+            <div class="year-pri">
+              <ul>
+                <li>
+                  <a href="" class="text-decoration-none">Privacy policy</a>
+                </li>
+                <li>
+                  <a href="" class="text-decoration-none">Terms of use</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/script/main.js"></script>
+    <!-- aos -->
+     <script>
+  AOS.init();
+</script>
+
+  
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+      crossorigin="anonymous"></script>
+  </body>
+</html>
